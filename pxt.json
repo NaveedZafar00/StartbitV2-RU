@@ -1,0 +1,21 @@
+{
+    "name": "StartbitV2-RU",
+    "version": "0.1.0",
+    "description": "Blocks for Hiwonder StartbitV2 (Russian)",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "RGBSonar": "github:Hiwonder/RGBSonar#v0.0.3"
+    },
+    "files": [
+        "README.md",
+        "StartbitV2.ts",
+        "StartbitRGBLight.ts",
+        "sendbuffer.asm"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "preferredEditor": "tsprj"
+}
